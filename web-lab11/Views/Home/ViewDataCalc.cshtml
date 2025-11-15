@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "ViewData Calculator";
+}
+
+<div class="container mt-4">
+    <h3>PassUsingViewData</h3>
+
+    <p><strong>Rand Value First :</strong> @ViewData["Number1"]</p>
+    <p><strong>Rand Value Second :</strong> @ViewData["Number2"]</p>
+
+    <p><strong>Add :</strong> @ViewData["Number1"] + @ViewData["Number2"] = @ViewData["Addition"]</p>
+
+    <p><strong>Sub :</strong> @ViewData["Number1"] - @ViewData["Number2"] = @ViewData["Subtraction"]</p>
+
+    <p><strong>Mult :</strong> @ViewData["Number1"] * @ViewData["Number2"] = @ViewData["Multiplication"]</p>
+
+    <p><strong>Div :</strong> @ViewData["Number1"] / @ViewData["Number2"] = @ViewData["Division"]</p>
+
+    <div class="mt-4">
+        <a href="@Url.Action("Index", "Home")" class="btn btn-secondary me-2">Back to Home</a>
+        <a href="@Url.Action("ViewBagCalc", "Home")" class="btn btn-warning">Generate New</a>
+    </div>
+</div>

@@ -1,0 +1,25 @@
+﻿@model CalculatorApp.Models.CalculationModel
+
+@{
+    ViewData["Title"] = "Model Calculator";
+}
+
+<div class="container mt-4">
+    <h3>PassUsingModel</h3>
+
+    <p><strong>Rand Value First :</strong> @Model.Number1</p>
+    <p><strong>Rand Value Second :</strong> @Model.Number2</p>
+
+    <p><strong>Add :</strong> @Model.Number1 + @Model.Number2 = @Model.Addition</p>
+
+    <p><strong>Sub :</strong> @Model.Number1 - @Model.Number2 = @Model.Subtraction</p>
+
+    <p><strong>Mult :</strong> @Model.Number1 * @Model.Number2 = @Model.Multiplication</p>
+
+    <p><strong>Div :</strong> @Model.Number1 / @Model.Number2 = @Model.Division</p>
+
+    <div class="mt-3">
+        <a href="@Url.Action("Index", "Home")" class="btn btn-secondary">Back to Home</a>
+        <a href="@Url.Action("ModelCalc", "Home")" class="btn btn-primary">Generate New Numbers</a>
+    </div>
+</div>

@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<h1>Calc Service Demonstration</h1>
+
+
+<ul>
+    <li>
+        <a href="@Url.Action("ModelCalc", "Home")">Using Model Calc</a>
+    </li>
+    <li>
+        <a href="@Url.Action("ViewDataCalc", "Home")">Using ViewData Calc</a>
+    </li>
+    <li>
+        <a href="@Url.Action("ViewBagCalc", "Home")">Using ViewBag Calc</a>
+    </li>
+    <li>
+        <a href="@Url.Action("ServiceInjectionCalc", "Home")">Using Service Injection Calc</a>
+    </li>
+</ul>
